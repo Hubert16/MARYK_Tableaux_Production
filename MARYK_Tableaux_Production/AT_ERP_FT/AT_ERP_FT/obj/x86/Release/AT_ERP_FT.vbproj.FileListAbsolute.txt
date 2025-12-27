@@ -1,0 +1,11 @@
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\bin\x86\Release\AT_ERP_FT.exe.config
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\bin\x86\Release\AT_ERP_FT.exe
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\bin\x86\Release\AT_ERP_FT.pdb
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\bin\x86\Release\AT_ERP_FT.xml
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\obj\x86\Release\AT_ERP_FT.Resources.resources
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\obj\x86\Release\AT_ERP_FT.vbproj.GenerateResource.Cache
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\obj\x86\Release\AT_ERP_FT.exe
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\obj\x86\Release\AT_ERP_FT.xml
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\obj\x86\Release\AT_ERP_FT.pdb
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\obj\x86\Release\AT_ERP_FT.vbproj.ResolveComReference.cache
+C:\Users\hubert\Documents\Visual Studio 2012\Projects\AT\AT_ERP\AT_ERP_FT\AT_ERP_FT\obj\x86\Release\AT_ERP_FT.frmAT_ERP_FT.resources
